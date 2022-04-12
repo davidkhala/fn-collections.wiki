@@ -1,0 +1,2 @@
+- If using FN in OCI, there is not pretty way to visualize multiple lines log. But piece by piece in OCI Log
+![image](https://user-images.githubusercontent.com/7227589/162995703-77b89fc2-e295-4394-bb53-a2e2774babc9.png)
